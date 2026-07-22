@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="screen_background">#F3F6FA</color>
+    <color name="status_background">#FFFFFF</color>
+    <color name="status_border">#CBD5E1</color>
+    <color name="status_text">#172033</color>
+    <color name="section_text">#334155</color>
+    <color name="primary">#1769AA</color>
+    <color name="primary_pressed">#0D4F86</color>
+    <color name="rescue">#C2410C</color>
+    <color name="rescue_pressed">#9A3412</color>
+    <color name="stop">#475569</color>
+    <color name="stop_pressed">#334155</color>
+    <color name="button_text">#FFFFFF</color>
+    <color name="warning_background">#FFF7ED</color>
+    <color name="warning_border">#FB923C</color>
+    <color name="warning_text">#9A3412</color>
+</resources>

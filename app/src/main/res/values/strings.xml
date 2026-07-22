@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BYD ADB Rescue</string>
+    <string name="normal_function">NORMALE FUNKTION</string>
+    <string name="enable_adb">ADB einmal aktivieren</string>
+    <string name="rescue_warning">NOTFALLTEST – nur starten, solange ADB noch verbunden ist.</string>
+    <string name="start_rescue">RETTUNGSMODUS STARTEN (3 MIN)</string>
+    <string name="stop_rescue">RETTUNGSMODUS STOPPEN</string>
+    <string name="rescue_active">RETTUNGSMODUS AKTIV</string>
+    <string name="rescue_finished">RETTUNGSMODUS BEENDET</string>
+    <string name="status_report">BYD ADB Rescue %1$s\nBuild: %2$s\nTrigger: %3$s\nUser: %4$d\nUID: %5$d\nBerechtigung WRITE_SECURE_SETTINGS: %6$b\nadb_enabled vorher: %7$d\nputInt-Rueckgabe: %8$b\nadb_enabled nachher: %9$d\nHarmloser Schreibtest: %10$b\n\nWaehle eine Funktion unten.</string>
+    <string name="rescue_report">BYD ADB Rescue %1$s\nBuild: %2$s\n%3$s\nVersuch: %4$d / 180\nRestzeit: %5$d Sekunden\n\nadb_enabled vorher: %6$d\nputInt-Rueckgabe: %7$b\nadb_enabled nachher: %8$d\n\nGlobaler Tick geschrieben: %9$b\nRestzeit geschrieben: %10$b\nErgebnis geschrieben: %11$b\nLetztes Ergebnis: %12$s\n\nKontrollwerte per ADB:\nsettings get global %13$s\nsettings get global %14$s\nsettings get global %15$s</string>
+</resources>

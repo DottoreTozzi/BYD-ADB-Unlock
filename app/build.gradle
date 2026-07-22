@@ -1,0 +1,89 @@
+import java.util.Properties
+
+plugins {
+    id 'com.android.application'
+}
+
+def keystoreProperties = new Properties()
+def keystorePropertiesFile = rootProject.file('keystore.properties')
+def hasReleaseKeystore = keystorePropertiesFile.exists()
+if (hasReleaseKeystore) {
+    keystorePropertiesFile.withInputStream { keystoreProperties.load(it) }
+}
+
+android {
+    namespace 'de.tozzi.bydadbkeeperdiag'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'de.tozzi.bydadbkeeperdiag'
+        minSdk 26
+        targetSdk 34
+        versionCode 14
+        versionName '1.3.1'
+
+        resValue 'string', 'build_variant', 'Generic'
+    }
+
+    flavorDimensions 'platform'
+    productFlavors {
+        modern {
+            dimension 'platform'
+            targetSdk 34
+            versionNameSuffix '-modern'
+            resValue 'string', 'build_variant', 'Modern / targetSdk 34'
+        }
+        android10 {
+            dimension 'platform'
+            targetSdk 29
+            versionNameSuffix '-android10'
+            resValue 'string', 'build_variant', 'Android 10 / targetSdk 29'
+        }
+    }
+
+    signingConfigs {
+        release {
+            if (hasReleaseKeystore) {
+                storeFile file(keystoreProperties['storeFile'])
+                storePassword keystoreProperties['storePassword']
+                keyAlias keystoreProperties['keyAlias']
+                keyPassword keystoreProperties['keyPassword']
+            }
+        }
+    }
+
+    buildTypes {
+        debug {
+            applicationIdSuffix '.debug'
+            versionNameSuffix '-debug'
+        }
+        release {
+            minifyEnabled false
+            shrinkResources false
+            if (hasReleaseKeystore) {
+                signingConfig signingConfigs.release
+            }
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    buildFeatures {
+        buildConfig true
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+    lint {
+        abortOnError true
+        checkReleaseBuilds true
+    }
+
+    packaging {
+        resources {
+            excludes += ['/META-INF/{AL2.0,LGPL2.1}']
+        }
+    }
+}

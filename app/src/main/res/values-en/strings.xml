@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BYD ADB Rescue</string>
+    <string name="normal_function">NORMAL FUNCTION</string>
+    <string name="enable_adb">Enable ADB once</string>
+    <string name="rescue_warning">EMERGENCY TEST – start only while ADB is still connected.</string>
+    <string name="start_rescue">START RESCUE MODE (3 MIN)</string>
+    <string name="stop_rescue">STOP RESCUE MODE</string>
+    <string name="rescue_active">RESCUE MODE ACTIVE</string>
+    <string name="rescue_finished">RESCUE MODE FINISHED</string>
+    <string name="status_report">BYD ADB Rescue %1$s\nBuild: %2$s\nTrigger: %3$s\nUser: %4$d\nUID: %5$d\nWRITE_SECURE_SETTINGS permission: %6$b\nadb_enabled before: %7$d\nputInt return value: %8$b\nadb_enabled after: %9$d\nHarmless write test: %10$b\n\nChoose a function below.</string>
+    <string name="rescue_report">BYD ADB Rescue %1$s\nBuild: %2$s\n%3$s\nAttempt: %4$d / 180\nRemaining: %5$d seconds\n\nadb_enabled before: %6$d\nputInt return value: %7$b\nadb_enabled after: %8$d\n\nGlobal tick written: %9$b\nRemaining time written: %10$b\nResult written: %11$b\nLast result: %12$s\n\nCheck values over ADB:\nsettings get global %13$s\nsettings get global %14$s\nsettings get global %15$s</string>
+</resources>

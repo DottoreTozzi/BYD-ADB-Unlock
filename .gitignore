@@ -1,0 +1,18 @@
+.gradle/
+.idea/
+*.iml
+local.properties
+keystore.properties
+*.jks
+*.keystore
+*.p12
+*.pem
+/build/
+**/build/
+.DS_Store
+captures/
+.externalNativeBuild/
+.cxx/
+# Locally generated signed release artifacts
+/app/android10/release/
+/app/modern/release/
