@@ -13,6 +13,10 @@ adb shell am get-current-user
 echo
 echo "ADB state:"
 adb shell settings get global adb_enabled
+printf "BYD Wireless enabled: "
+adb shell getprop persist.sys.adb.wiress.enable
+printf "BYD Wireless connection: "
+adb shell getprop sys.connect.adb.wiress
 adb shell getprop init.svc.adbd
 adb shell getprop service.adb.tcp.port
 

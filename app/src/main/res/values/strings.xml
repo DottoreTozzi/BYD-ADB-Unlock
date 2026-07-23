@@ -1,13 +1,19 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">BYD ADB Rescue</string>
-    <string name="normal_function">NORMALE FUNKTION</string>
-    <string name="enable_adb">ADB einmal aktivieren</string>
-    <string name="rescue_warning">NOTFALLTEST – nur starten, solange ADB noch verbunden ist.</string>
-    <string name="start_rescue">RETTUNGSMODUS STARTEN (3 MIN)</string>
-    <string name="stop_rescue">RETTUNGSMODUS STOPPEN</string>
+    <string name="enable_both_adb">BEIDE ADB-MODI AKTIVIEREN</string>
+    <string name="menu_overflow_glyph" translatable="false">⋮</string>
+    <string name="menu_more_options">Weitere Optionen</string>
+    <string name="menu_refresh">Status aktualisieren</string>
+    <string name="menu_start_rescue">Rettungsmodus starten (3 Min.)</string>
+    <string name="menu_stop_rescue">Rettungsmodus stoppen</string>
     <string name="rescue_active">RETTUNGSMODUS AKTIV</string>
     <string name="rescue_finished">RETTUNGSMODUS BEENDET</string>
-    <string name="status_report">BYD ADB Rescue %1$s\nBuild: %2$s\nTrigger: %3$s\nUser: %4$d\nUID: %5$d\nBerechtigung WRITE_SECURE_SETTINGS: %6$b\nadb_enabled vorher: %7$d\nputInt-Rueckgabe: %8$b\nadb_enabled nachher: %9$d\nHarmloser Schreibtest: %10$b\n\nWaehle eine Funktion unten.</string>
-    <string name="rescue_report">BYD ADB Rescue %1$s\nBuild: %2$s\n%3$s\nVersuch: %4$d / 180\nRestzeit: %5$d Sekunden\n\nadb_enabled vorher: %6$d\nputInt-Rueckgabe: %7$b\nadb_enabled nachher: %8$d\n\nGlobaler Tick geschrieben: %9$b\nRestzeit geschrieben: %10$b\nErgebnis geschrieben: %11$b\nLetztes Ergebnis: %12$s\n\nKontrollwerte per ADB:\nsettings get global %13$s\nsettings get global %14$s\nsettings get global %15$s</string>
+    <string name="value_yes">Ja</string>
+    <string name="value_no">Nein</string>
+    <string name="write_call_not_executed">Nicht ausgeführt</string>
+    <string name="write_call_accepted">Akzeptiert</string>
+    <string name="write_call_not_accepted">Nicht akzeptiert</string>
+    <string name="status_report">BYD ADB Rescue %1$s\nBuild: %2$s\nAuslöser: %3$s\nUser: %4$d\nUID: %5$d\nWRITE_SECURE_SETTINGS: %6$b\n\nStandard-ADB (adb_enabled)\nVorher: %7$d\nSchreibversuch: %8$s\nSchreibaufruf: %9$s\nNachher: %10$d\n\nBYD Wireless ADB\npersist.sys.adb.wiress.enable\nVorher: %11$s\nSchreibversuch: %12$s\nSchreibaufruf: %13$s\nNachher: %14$s\n\nsys.connect.adb.wiress\nVorher: %15$s\nSchreibversuch: %16$s\nSchreibaufruf: %17$s\nNachher: %18$s\n\nHarmloser Settings-Schreibtest: %19$b\n\nDie Schaltfläche aktiviert beide ADB-Modi. Der Rettungsmodus befindet sich im Drei-Punkte-Menü.</string>
+    <string name="rescue_report">BYD ADB Rescue %1$s\nBuild: %2$s\n%3$s\nVersuch: %4$d / 180\nRestzeit: %5$d Sekunden\n\nStandard-ADB\nadb_enabled: %6$d → %9$d\nSchreibversuch: %7$s\nSchreibaufruf: %8$s\n\nBYD Wireless ADB\npersist.sys.adb.wiress.enable: %10$s → %13$s\nSchreibversuch: %11$s\nSchreibaufruf: %12$s\nsys.connect.adb.wiress: %14$s → %17$s\nSchreibversuch: %15$s\nSchreibaufruf: %16$s\n\nDiagnosewerte geschrieben\nTick: %18$b\nRestzeit: %19$b\nErgebnis: %20$b</string>
 </resources>

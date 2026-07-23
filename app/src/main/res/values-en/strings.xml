@@ -1,13 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">BYD ADB Rescue</string>
-    <string name="normal_function">NORMAL FUNCTION</string>
-    <string name="enable_adb">Enable ADB once</string>
-    <string name="rescue_warning">EMERGENCY TEST – start only while ADB is still connected.</string>
-    <string name="start_rescue">START RESCUE MODE (3 MIN)</string>
-    <string name="stop_rescue">STOP RESCUE MODE</string>
+    <string name="enable_both_adb">ENABLE BOTH ADB MODES</string>
+    <string name="menu_more_options">More options</string>
+    <string name="menu_refresh">Refresh status</string>
+    <string name="menu_start_rescue">Start rescue mode (3 min)</string>
+    <string name="menu_stop_rescue">Stop rescue mode</string>
     <string name="rescue_active">RESCUE MODE ACTIVE</string>
     <string name="rescue_finished">RESCUE MODE FINISHED</string>
-    <string name="status_report">BYD ADB Rescue %1$s\nBuild: %2$s\nTrigger: %3$s\nUser: %4$d\nUID: %5$d\nWRITE_SECURE_SETTINGS permission: %6$b\nadb_enabled before: %7$d\nputInt return value: %8$b\nadb_enabled after: %9$d\nHarmless write test: %10$b\n\nChoose a function below.</string>
-    <string name="rescue_report">BYD ADB Rescue %1$s\nBuild: %2$s\n%3$s\nAttempt: %4$d / 180\nRemaining: %5$d seconds\n\nadb_enabled before: %6$d\nputInt return value: %7$b\nadb_enabled after: %8$d\n\nGlobal tick written: %9$b\nRemaining time written: %10$b\nResult written: %11$b\nLast result: %12$s\n\nCheck values over ADB:\nsettings get global %13$s\nsettings get global %14$s\nsettings get global %15$s</string>
+    <string name="value_yes">yes</string>
+    <string name="value_no">no</string>
+    <string name="write_call_not_executed">not executed</string>
+    <string name="write_call_accepted">accepted</string>
+    <string name="write_call_not_accepted">not accepted</string>
+    <string name="status_report">BYD ADB Rescue %1$s\nBuild: %2$s\nTrigger: %3$s\nUser: %4$d\nUID: %5$d\nWRITE_SECURE_SETTINGS: %6$b\n\nStandard ADB (adb_enabled)\nBefore: %7$d\nWrite attempted: %8$s\nWrite call: %9$s\nAfter: %10$d\n\nBYD Wireless ADB\npersist.sys.adb.wiress.enable\nBefore: %11$s\nWrite attempted: %12$s\nWrite call: %13$s\nAfter: %14$s\n\nsys.connect.adb.wiress\nBefore: %15$s\nWrite attempted: %16$s\nWrite call: %17$s\nAfter: %18$s\n\nHarmless Settings write test: %19$b\n\nThe button enables both ADB modes. Rescue mode is available from the three-dot menu.</string>
+    <string name="rescue_report">BYD ADB Rescue %1$s\nBuild: %2$s\n%3$s\nAttempt: %4$d / 180\nRemaining: %5$d seconds\n\nStandard ADB\nadb_enabled: %6$d → %9$d\nWrite attempted: %7$s\nWrite call: %8$s\n\nBYD Wireless ADB\npersist.sys.adb.wiress.enable: %10$s → %13$s\nWrite attempted: %11$s\nWrite call: %12$s\nsys.connect.adb.wiress: %14$s → %17$s\nWrite attempted: %15$s\nWrite call: %16$s\n\nDiagnostic values written\nTick: %18$b\nRemaining: %19$b\nResult: %20$b</string>
 </resources>

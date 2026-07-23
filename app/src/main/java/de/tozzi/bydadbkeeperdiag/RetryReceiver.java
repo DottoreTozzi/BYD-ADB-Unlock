@@ -22,6 +22,6 @@ public final class RetryReceiver extends BroadcastReceiver {
     @Override
     public void onReceive(Context context, Intent intent) {
         int delaySeconds = intent == null ? -1 : intent.getIntExtra("delay_seconds", -1);
-        Keeper.enable(context, "ALARM_RETRY:" + delaySeconds + "s");
+        Keeper.enableBoth(context, "ALARM_RETRY:" + delaySeconds + "s");
     }
 }

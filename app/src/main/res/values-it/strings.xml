@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BYD ADB Rescue</string>
+    <string name="enable_both_adb">ATTIVA ENTRAMBE LE MODALITÀ ADB</string>
+    <string name="menu_more_options">Altre opzioni</string>
+    <string name="menu_refresh">Aggiorna stato</string>
+    <string name="menu_start_rescue">Avvia modalità rescue (3 min)</string>
+    <string name="menu_stop_rescue">Arresta modalità rescue</string>
+    <string name="rescue_active">MODALITÀ RESCUE ATTIVA</string>
+    <string name="rescue_finished">MODALITÀ RESCUE TERMINATA</string>
+    <string name="value_yes">sì</string>
+    <string name="value_no">no</string>
+    <string name="write_call_not_executed">non eseguita</string>
+    <string name="write_call_accepted">accettata</string>
+    <string name="write_call_not_accepted">non accettata</string>
+    <string name="status_report">BYD ADB Rescue %1$s\nBuild: %2$s\nAttivazione: %3$s\nUtente: %4$d\nUID: %5$d\nWRITE_SECURE_SETTINGS: %6$b\n\nADB standard (adb_enabled)\nPrima: %7$d\nTentativo di scrittura: %8$s\nChiamata di scrittura: %9$s\nDopo: %10$d\n\nADB wireless BYD\npersist.sys.adb.wiress.enable\nPrima: %11$s\nTentativo di scrittura: %12$s\nChiamata di scrittura: %13$s\nDopo: %14$s\n\nsys.connect.adb.wiress\nPrima: %15$s\nTentativo di scrittura: %16$s\nChiamata di scrittura: %17$s\nDopo: %18$s\n\nTest innocuo di scrittura Settings: %19$b\n\nIl pulsante attiva entrambe le modalità ADB. La modalità rescue si trova nel menu con i tre puntini.</string>
+    <string name="rescue_report">BYD ADB Rescue %1$s\nBuild: %2$s\n%3$s\nTentativo: %4$d / 180\nTempo restante: %5$d secondi\n\nADB standard\nadb_enabled: %6$d → %9$d\nTentativo di scrittura: %7$s\nChiamata di scrittura: %8$s\n\nADB wireless BYD\npersist.sys.adb.wiress.enable: %10$s → %13$s\nTentativo di scrittura: %11$s\nChiamata di scrittura: %12$s\nsys.connect.adb.wiress: %14$s → %17$s\nTentativo di scrittura: %15$s\nChiamata di scrittura: %16$s\n\nValori diagnostici scritti\nTick: %18$b\nTempo restante: %19$b\nRisultato: %20$b</string>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BYD ADB Rescue</string>
+    <string name="enable_both_adb">ACTIVAR AMBOS MODOS ADB</string>
+    <string name="menu_more_options">Más opciones</string>
+    <string name="menu_refresh">Actualizar estado</string>
+    <string name="menu_start_rescue">Iniciar modo de rescate (3 min)</string>
+    <string name="menu_stop_rescue">Detener modo de rescate</string>
+    <string name="rescue_active">MODO DE RESCATE ACTIVO</string>
+    <string name="rescue_finished">MODO DE RESCATE FINALIZADO</string>
+    <string name="value_yes">sí</string>
+    <string name="value_no">no</string>
+    <string name="write_call_not_executed">no ejecutada</string>
+    <string name="write_call_accepted">aceptada</string>
+    <string name="write_call_not_accepted">no aceptada</string>
+    <string name="status_report">BYD ADB Rescue %1$s\nBuild: %2$s\nActivación: %3$s\nUsuario: %4$d\nUID: %5$d\nWRITE_SECURE_SETTINGS: %6$b\n\nADB estándar (adb_enabled)\nAntes: %7$d\nIntento de escritura: %8$s\nLlamada de escritura: %9$s\nDespués: %10$d\n\nADB inalámbrico de BYD\npersist.sys.adb.wiress.enable\nAntes: %11$s\nIntento de escritura: %12$s\nLlamada de escritura: %13$s\nDespués: %14$s\n\nsys.connect.adb.wiress\nAntes: %15$s\nIntento de escritura: %16$s\nLlamada de escritura: %17$s\nDespués: %18$s\n\nPrueba inocua de escritura en Settings: %19$b\n\nEl botón activa ambos modos ADB. El modo de rescate está en el menú de tres puntos.</string>
+    <string name="rescue_report">BYD ADB Rescue %1$s\nBuild: %2$s\n%3$s\nIntento: %4$d / 180\nTiempo restante: %5$d segundos\n\nADB estándar\nadb_enabled: %6$d → %9$d\nIntento de escritura: %7$s\nLlamada de escritura: %8$s\n\nADB inalámbrico de BYD\npersist.sys.adb.wiress.enable: %10$s → %13$s\nIntento de escritura: %11$s\nLlamada de escritura: %12$s\nsys.connect.adb.wiress: %14$s → %17$s\nIntento de escritura: %15$s\nLlamada de escritura: %16$s\n\nValores de diagnóstico escritos\nTick: %18$b\nTiempo restante: %19$b\nResultado: %20$b</string>
+</resources>

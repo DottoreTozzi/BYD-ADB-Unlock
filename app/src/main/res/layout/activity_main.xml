@@ -6,64 +6,52 @@
     android:orientation="vertical"
     android:padding="24dp">
 
-    <ScrollView
+    <FrameLayout
         android:layout_width="match_parent"
         android:layout_height="0dp"
-        android:layout_weight="1"
-        android:background="@drawable/status_panel"
-        android:fillViewport="true">
+        android:layout_weight="1">
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/status_panel"
+            android:fillViewport="true">
+
+            <TextView
+                android:id="@+id/status"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="monospace"
+                android:paddingStart="22dp"
+                android:paddingTop="22dp"
+                android:paddingEnd="62dp"
+                android:paddingBottom="22dp"
+                android:textColor="@color/status_text"
+                android:textIsSelectable="true"
+                android:textSize="18sp" />
+        </ScrollView>
 
         <TextView
-            android:id="@+id/status"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:fontFamily="monospace"
-            android:padding="22dp"
+            android:id="@+id/overflow_menu"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:layout_gravity="top|end"
+            android:background="?android:attr/selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:contentDescription="@string/menu_more_options"
+            android:focusable="true"
+            android:gravity="center"
+            android:text="@string/menu_overflow_glyph"
             android:textColor="@color/status_text"
-            android:textIsSelectable="true"
-            android:textSize="18sp" />
-    </ScrollView>
-
-    <TextView
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="18dp"
-        android:text="@string/normal_function"
-        android:textColor="@color/section_text"
-        android:textStyle="bold" />
+            android:textSize="32sp" />
+    </FrameLayout>
 
     <Button
         android:id="@+id/enable_adb"
         style="@style/Widget.BydAdbRescue.Button.Primary"
         android:layout_width="match_parent"
-        android:layout_height="64dp"
-        android:layout_marginTop="8dp"
-        android:text="@string/enable_adb" />
-
-    <TextView
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="22dp"
-        android:background="@drawable/warning_panel"
-        android:padding="12dp"
-        android:text="@string/rescue_warning"
-        android:textColor="@color/warning_text"
-        android:textStyle="bold" />
-
-    <Button
-        android:id="@+id/start_rescue"
-        style="@style/Widget.BydAdbRescue.Button.Rescue"
-        android:layout_width="match_parent"
-        android:layout_height="64dp"
-        android:layout_marginTop="12dp"
-        android:text="@string/start_rescue" />
-
-    <Button
-        android:id="@+id/stop_rescue"
-        style="@style/Widget.BydAdbRescue.Button.Stop"
-        android:layout_width="match_parent"
-        android:layout_height="56dp"
-        android:layout_marginTop="10dp"
-        android:text="@string/stop_rescue" />
+        android:layout_height="68dp"
+        android:layout_marginTop="18dp"
+        android:text="@string/enable_both_adb" />
 
 </LinearLayout>

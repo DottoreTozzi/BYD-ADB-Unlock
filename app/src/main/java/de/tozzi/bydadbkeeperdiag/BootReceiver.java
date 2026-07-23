@@ -22,7 +22,7 @@ public final class BootReceiver extends BroadcastReceiver {
     @Override
     public void onReceive(Context context, Intent intent) {
         String action = intent == null ? "UNKNOWN" : String.valueOf(intent.getAction());
-        Keeper.enable(context, "BOOT_RECEIVER:" + action);
+        Keeper.enableBoth(context, "BOOT_RECEIVER:" + action);
         Scheduler.scheduleAll(context);
     }
 }

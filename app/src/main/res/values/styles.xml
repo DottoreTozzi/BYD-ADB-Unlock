@@ -21,11 +21,4 @@
         <item name="android:background">@drawable/button_primary</item>
     </style>
 
-    <style name="Widget.BydAdbRescue.Button.Rescue" parent="Widget.BydAdbRescue.Button.Base">
-        <item name="android:background">@drawable/button_rescue</item>
-    </style>
-
-    <style name="Widget.BydAdbRescue.Button.Stop" parent="Widget.BydAdbRescue.Button.Base">
-        <item name="android:background">@drawable/button_stop</item>
-    </style>
 </resources>

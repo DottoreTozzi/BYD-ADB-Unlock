@@ -1,8 +1,9 @@
 name: Android build
 
+# Automatic push and pull-request builds are intentionally disabled.
+# Start this workflow manually from the GitHub Actions tab when needed.
 on:
-  push:
-  pull_request:
+  workflow_dispatch:
 
 jobs:
   build:

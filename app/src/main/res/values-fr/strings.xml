@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BYD ADB Rescue</string>
+    <string name="enable_both_adb">ACTIVER LES DEUX MODES ADB</string>
+    <string name="menu_more_options">Plus d\'options</string>
+    <string name="menu_refresh">Actualiser l\'état</string>
+    <string name="menu_start_rescue">Démarrer le mode secours (3 min)</string>
+    <string name="menu_stop_rescue">Arrêter le mode secours</string>
+    <string name="rescue_active">MODE SECOURS ACTIF</string>
+    <string name="rescue_finished">MODE SECOURS TERMINÉ</string>
+    <string name="value_yes">oui</string>
+    <string name="value_no">non</string>
+    <string name="write_call_not_executed">non exécuté</string>
+    <string name="write_call_accepted">accepté</string>
+    <string name="write_call_not_accepted">non accepté</string>
+    <string name="status_report">BYD ADB Rescue %1$s\nBuild : %2$s\nDéclencheur : %3$s\nUtilisateur : %4$d\nUID : %5$d\nWRITE_SECURE_SETTINGS : %6$b\n\nADB standard (adb_enabled)\nAvant : %7$d\nTentative d\'écriture : %8$s\nAppel d\'écriture : %9$s\nAprès : %10$d\n\nADB sans fil BYD\npersist.sys.adb.wiress.enable\nAvant : %11$s\nTentative d\'écriture : %12$s\nAppel d\'écriture : %13$s\nAprès : %14$s\n\nsys.connect.adb.wiress\nAvant : %15$s\nTentative d\'écriture : %16$s\nAppel d\'écriture : %17$s\nAprès : %18$s\n\nTest d\'écriture Settings sans risque : %19$b\n\nLe bouton active les deux modes ADB. Le mode secours se trouve dans le menu à trois points.</string>
+    <string name="rescue_report">BYD ADB Rescue %1$s\nBuild : %2$s\n%3$s\nTentative : %4$d / 180\nTemps restant : %5$d secondes\n\nADB standard\nadb_enabled : %6$d → %9$d\nTentative d\'écriture : %7$s\nAppel d\'écriture : %8$s\n\nADB sans fil BYD\npersist.sys.adb.wiress.enable : %10$s → %13$s\nTentative d\'écriture : %11$s\nAppel d\'écriture : %12$s\nsys.connect.adb.wiress : %14$s → %17$s\nTentative d\'écriture : %15$s\nAppel d\'écriture : %16$s\n\nValeurs de diagnostic écrites\nTick : %18$b\nTemps restant : %19$b\nRésultat : %20$b</string>
+</resources>

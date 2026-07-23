@@ -16,16 +16,23 @@ package de.tozzi.bydadbkeeperdiag;
 
 final class AdbResult {
     final int before;
+    final boolean writeAttempted;
     final boolean writeAccepted;
     final int after;
 
-    AdbResult(int before, boolean writeAccepted, int after) {
+    AdbResult(int before, boolean writeAttempted, boolean writeAccepted, int after) {
         this.before = before;
+        this.writeAttempted = writeAttempted;
         this.writeAccepted = writeAccepted;
         this.after = after;
     }
 
     String compact() {
-        return "before=" + before + " put=" + writeAccepted + " after=" + after;
+        return "before=" + before
+                + " attempted=" + writeAttempted
+                + " accepted=" + (writeAttempted
+                        ? Boolean.toString(writeAccepted)
+                        : "n/a")
+                + " after=" + after;
     }
 }
